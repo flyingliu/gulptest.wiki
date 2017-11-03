@@ -15,6 +15,7 @@ https://scene.aoliliya.com/scene/mobile/123456
 * setView
 * getPosition
 * changeSpace  	// 切换场景 {effectId: 8, spaceId: "58"}
+* defaultEffect   // 获取默认特效列表
 
 
 
