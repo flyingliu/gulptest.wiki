@@ -8,12 +8,12 @@ https://scene.aoliliya.com/scene/mobile/123456
 
 # 约定方法名： 
 
-longPress	//长按事件
-getGroups	//获取列表分组
-setViewLook  	   
-setView
-getPosition
-changeSpace  	// 切换场景 {effectId: 8, spaceId: "58"}
+* longPress	//长按事件
+* getGroups	//获取列表分组
+* setViewLook  	   
+* setView
+* getPosition
+* changeSpace  	// 切换场景 {effectId: 8, spaceId: "58"}
 
 
 
