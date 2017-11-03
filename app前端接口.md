@@ -1,12 +1,13 @@
 
-------------------------------------
 
-VR秀交互接口
+
+### VR秀交互接口
+
 https://scene.aoliliya.com/scene/mobile/123456
 
 
 
-# 约定方法名： 
+### 约定方法名： 
 
 * longPress	//长按事件
 * getGroups	//获取列表分组
@@ -17,19 +18,19 @@ https://scene.aoliliya.com/scene/mobile/123456
 
 
 
-获取热点位置
+### 获取热点位置
 vr.getPosition()
 
-发布热点：
+### 发布热点：
 vr.release()
 
 
-取消发布热点：
+### 取消发布热点：
 vr.cancelRelease()
 
 -------------------------------
 
-设置特效：
+### 设置特效：
 vr.setEffect(data)
 
 
@@ -58,23 +59,23 @@ vr.setEffect(data)
         `"createdId": 1`
     `}`
 
-关闭特效：
+### 关闭特效：
 vr.setEffect(0)
 
 --------------------------
 
 
-设置初始视角
+### 设置初始视角
 
 vr.setViewLook()    
 返回：{vlookat: -9.346370725410788, hlookat: 484.7424773792524}
 
 
-设置焦距范围
+### 设置焦距范围
 vr.setView(for,min,max)
 返回： {fov: 55, fovMin: 50, fovMax: 60}
 
-切换子场景：
+### 切换子场景：
 vr.loadSpace(spaceId)
 
 
