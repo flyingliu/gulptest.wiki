@@ -1,1 +1,85 @@
-Welcome to the gulptest wiki的!
+
+------------------------------------
+
+VR秀交互接口
+https://scene.aoliliya.com/scene/mobile/123456
+
+
+
+# 约定方法名： 
+
+longPress	//长按事件
+getGroups	//获取列表分组
+setViewLook  	   
+setView
+getPosition
+changeSpace  	// 切换场景 {effectId: 8, spaceId: "58"}
+
+
+
+获取热点位置
+vr.getPosition()
+
+发布热点：
+vr.release()
+
+
+取消发布热点：
+vr.cancelRelease()
+
+-------------------------------
+
+设置特效：
+vr.setEffect(data)
+
+
+
+特效数据格式为：
+`    data = {`
+        `"id": 19,`
+        `"name": "我的铃铛",`
+        `"mode": "image",`
+        `"imageurl": "/group1/M00/01/23/rBCgUFmT406AaOcGAAAOQkP8Ex8152.png",`
+        `"imagescale": "1.0",`
+        `"flakes": "200",`
+        `"color": "",`
+        `"floor": "0.7",`
+        `"speed": "1.5",`
+        `"spreading": "1.0",`
+        `"shake": "1.0",`
+        `"speedvariance": "2.0",`
+        `"wind": "0.0",`
+        `"winddir": "",`
+        `"rainwidth": "",`
+        `"rainalpha": "",`
+        `"type": 1,`
+        `"createdDate": 1502864217000,`
+        `"modifiedDate": 1502864217000,`
+        `"createdId": 1`
+    `}`
+
+关闭特效：
+vr.setEffect(0)
+
+--------------------------
+
+
+设置初始视角
+
+vr.setViewLook()    
+返回：{vlookat: -9.346370725410788, hlookat: 484.7424773792524}
+
+
+设置焦距范围
+vr.setView(for,min,max)
+返回： {fov: 55, fovMin: 50, fovMax: 60}
+
+切换子场景：
+vr.loadSpace(spaceId)
+
+
+
+
+
+
+
