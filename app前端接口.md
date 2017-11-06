@@ -16,7 +16,13 @@ https://scene.aoliliya.com/scene/mobile/123456
 * getPosition
 * changeSpace  	// 切换场景 {effectId: 8, spaceId: "58"}
 * defaultEffect   // 获取默认特效列表
-* clickhotspot //点击热点进入编辑模式，返回数据{hotspotId: 734, atv: "19.89530065403592", ath: "138.2407753461409", iconId: 1, title: "你在哪里上班", …}
+* clickhotspot //点击热点进入编辑模式，返回数据{flag:3,hotspotId: 734, atv: "19.89530065403592", ath: "138.2407753461409", iconId: 1, title: "你在哪里上班", …}
+
+约定热点类型：
+外链:1
+链接器：2
+图文热点：3
+
 
 
 
