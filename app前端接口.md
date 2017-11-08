@@ -87,6 +87,18 @@ vr.setView(for,min,max)
 ### 切换子场景：
 vr.loadSpace(spaceId)
 
+### 热点数据更新
+vr.updata(data)
+
+data的格式为一个对象，
+
+`data = {`
+   `flag:2,`
+   `title:"大师傅地方",`
+   `iconId:17`
+`}`
+
+
 
 
 
