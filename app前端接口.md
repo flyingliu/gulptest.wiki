@@ -18,6 +18,7 @@ https://scene.aoliliya.com/scene/mobile/123456
 * defaultEffect   // 获取默认特效列表
 * clickhotspot //点击图文热点进入编辑模式，返回数据{flag:3,hotspotId: 734, atv: "19.89530065403592", ath: "138.2407753461409", iconId: 1, title: "你在哪里上班", …}
 
+
 **约定热点类型：**
 
 * 外链:1
@@ -117,6 +118,9 @@ data = {
     iconId:17
 }
 ```
+
+### 取消热点发布
+`vr.cancelRelease()`
 
 
 
