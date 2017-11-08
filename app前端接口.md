@@ -90,15 +90,33 @@ vr.loadSpace(spaceId)
 ### 热点数据更新
 vr.updata(data)
 
-data的格式为一个对象，
+data的格式为一个对象， flag这个字段为必传项，其余的有更新的都需要传过来，也就是新的值会覆盖以前的值，如果没有更改的项非必传。
+``` javascript
+    data = {
+       flag:2,    
+       title:"大师傅地方",
+       iconId:17
+    }
+```
+### 热点删除
+`vr.removeHotspot(flag)`
 
-`data = {`
-   `flag:2,`
-   `title:"大师傅地方",`
-   `iconId:17`
-`}`
+参数为热点类型 1，2，3 ，如：vr.removeHotspot(1)，这个执行循序为点击某个热点后，才能找到相应的热点并删除。
 
+### 热点发布
+vr.release(data);
 
+data的格式为一个对象， flag这个字段为必传项。
+``` javascript
+data = {
+    ath:"-159.80212354750535",
+    atv:"23.82909908863683",
+    flag:2,
+    hotspotId:"800",
+    title:"大师傅地方",
+    iconId:17
+}
+```
 
 
 
