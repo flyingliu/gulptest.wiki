@@ -131,7 +131,7 @@ https://vr.aoliliya.com/strategy/page?cardId=1#/countUrl
 ### 订单记录列表(包含功能和模板记录，可路由至详情)
 https://vr.aoliliya.com/strategy/page?cardId=1#/orderListUrl
 
-### 模板详情
+### 功能详情
 https://vr.aoliliya.com/strategy/page?cardId=1#/functionDetailUrl/:id
 
 ### 模板详情
