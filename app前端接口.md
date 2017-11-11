@@ -122,6 +122,23 @@ data = {
 ### 取消热点发布
 `vr.cancelRelease()`
 
+###  名片认证
+https://vr.aoliliya.com/strategy/page?cardId=1#/authenticationUrl
+
+###  数据统计
+https://vr.aoliliya.com/strategy/page?cardId=1#/countUrl
+
+### 订单记录列表(包含功能和模板记录，可路由至详情)
+https://vr.aoliliya.com/strategy/page?cardId=1#/orderListUrl
+
+### 模板详情
+https://vr.aoliliya.com/strategy/page?cardId=1#/functionDetailUrl/:id
+
+### 模板详情
+https://vr.aoliliya.com/strategy/page?cardId=1#/templateDetailUrl/:id
+
+
+
 
 
 
