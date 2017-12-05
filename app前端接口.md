@@ -85,6 +85,10 @@ vr.setViewLook()
 vr.setView(for,min,max)
 返回： {fov: 55, fovMin: 50, fovMax: 60}
 
+### 获取视角
+vr.getView()
+返回： {fov: 70.48998275016191, min: 20, max: 120, ath: 72.81952502293528, atv: 9.080420535189136}
+
 ### 切换子场景：
 vr.loadSpace(spaceId)
 
